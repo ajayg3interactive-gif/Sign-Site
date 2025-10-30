@@ -1,15 +1,23 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { Box, Button } from "@mui/material";
+import "./App.css";
+import { useState } from "react";
+import Form from "./Components/Form";
 
 function App() {
-
   return (
-    <>
-    
-    </>
-  )
+    <Box
+      sx={{
+        height: "100vh",
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "center",
+        alignItems: "center",
+        // position: "relative",
+      }}
+    >
+      <Form />
+    </Box>
+  );
 }
 
-export default App
+export default App;

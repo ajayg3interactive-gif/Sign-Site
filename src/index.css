@@ -4,3 +4,11 @@
   box-sizing: border-box;
   font-family: "Nunito", sans-serif;
 }
+
+{
+    test: /\.css$/,
+    loaders: [
+      'style-loader',
+      'css-loader?modules'
+    ]
+  },
